@@ -28,7 +28,7 @@ An AI feature is only as good as the software around it. These are the parts I'v
 |---|---|---|
 | [**Safe agent runtime**](https://github.com/Esoteriikos/safe-agent-execution-runtime)<br>Python, Firecracker | Lets an AI agent work inside a microVM, then undoes its file and database changes | Forks a running sandbox in 0.07 s, against 0.77 s for a fresh one |
 | [**ML artifact ledger**](https://github.com/Esoteriikos/ml-artifact-ledger)<br>Python | Versions data, models, config and code together, and rebuilds a model from its record | A 1% change to a 1 GiB file adds 13.6 MiB, against 1,024 MiB with DVC or Git LFS |
-| [**Log engine**](https://github.com/Esoteriikos/partitioned-log-engine-with-query-planner)<br>Go | Uses small indexes to decide which data a query can skip before reading it | Exact-value queries run 19 to 125 times faster than its own full scan |
+| [**Log engine**](https://github.com/Esoteriikos/partitioned-log-engine-with-query-planner)<br>Go | Uses small indexes to decide which data a query can skip before reading it | Looking up one path, request ID or service error runs 21 to 284 times faster than its own full scan |
 | [**GPU cluster scheduler**](https://github.com/Esoteriikos/gpu-cluster-fair-share-scheduler)<br>Go | Shares a GPU cluster fairly between teams, tested on public traces | Cut p95 wait from 35 hours to 29 minutes on Microsoft's Philly trace at 80% load |
 
 Also: [LLM batch inference](https://github.com/Esoteriikos/preemption-safe-llm-inference-platform) that keeps going when a GPU is taken away.
