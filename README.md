@@ -6,13 +6,6 @@ I'm finishing an M.S. in Computer Science at the University of Southern Californ
 
 [Website](https://esoteriikos.github.io) · [LinkedIn](https://www.linkedin.com/in/shubham-ch)
 
-## AI in products
-
-- [**DevOps Command Center**](https://github.com/Esoteriikos/LLM-MCP-Command-Center): run Git and Docker tasks by asking in plain English. Gemini picks the tool and MCP runs it.
-- [**Financial research platform**](https://github.com/Esoteriikos/Financial-Research-Platform): enter a stock ticker and get a report built from market data, news and Gemini analysis.
-- [**Real-time voice and robot serving**](https://github.com/Esoteriikos/deadline-aware-realtime-model-serving): talk to an assistant and interrupt it mid-sentence, and it stops to listen.
-- [**Real-time anomaly detection**](https://github.com/Esoteriikos/Real-Time-Anomaly-Detection): scores transactions for fraud as they stream in, with an API and live dashboards.
-
 ## Accessible AI
 
 [**Screen reader agent**](https://github.com/Esoteriikos/screen-reader-agent-for-blind-users) is a browser assistant designed for blind users. Instead of listening to a whole page, you say what you want and it finds it.
@@ -27,12 +20,6 @@ I'm finishing an M.S. in Computer Science at the University of Southern Californ
 - [**Parallel agent merge coordinator**](https://github.com/Esoteriikos/parallel-agent-merge-coordinator): lets several coding agents work on one repository and catches conflicts that Git misses.
 - [**Agent judge evaluation**](https://github.com/Esoteriikos/calibrated-agent-judge-evaluation): measures how well a judge ranks coding-agent runs, using 3,430 public runs.
 
-## Vision and video
-
-- [**Streaming video understanding**](https://github.com/Esoteriikos/streaming-video-understanding): answers questions about a live video and shows the moments that support each answer.
-- [**Aerial tracking**](https://github.com/Esoteriikos/aerial-tracking-runtime-tensorrt): follows small objects in drone video within a fixed time per frame.
-- [**Emotion recognizer**](https://github.com/Esoteriikos/emotion-recognizer): finds faces in photos, video or a webcam and labels the expression.
-
 ## The engineering behind it
 
 An AI feature is only as good as the software around it. These are the parts I've built to keep it safe, repeatable, fast and affordable.
@@ -45,6 +32,19 @@ An AI feature is only as good as the software around it. These are the parts I'v
 | [**GPU cluster scheduler**](https://github.com/Esoteriikos/gpu-cluster-fair-share-scheduler)<br>Go | Shares a GPU cluster fairly between teams, tested on public traces | Cut p95 wait from 35 hours to 29 minutes on Microsoft's Philly trace at 80% load |
 
 Also: [LLM batch inference](https://github.com/Esoteriikos/preemption-safe-llm-inference-platform) that keeps going when a GPU is taken away.
+
+## AI in products
+
+- [**DevOps Command Center**](https://github.com/Esoteriikos/LLM-MCP-Command-Center): run Git and Docker tasks by asking in plain English. Gemini picks the tool and MCP runs it.
+- [**Financial research platform**](https://github.com/Esoteriikos/Financial-Research-Platform): enter a stock ticker and get a report built from market data, news and Gemini analysis.
+- [**Real-time voice and robot serving**](https://github.com/Esoteriikos/deadline-aware-realtime-model-serving): talk to an assistant and interrupt it mid-sentence, and it stops to listen.
+- [**Real-time anomaly detection**](https://github.com/Esoteriikos/Real-Time-Anomaly-Detection): scores transactions for fraud as they stream in, with an API and live dashboards.
+
+## Vision and video
+
+- [**Streaming video understanding**](https://github.com/Esoteriikos/streaming-video-understanding): answers questions about a live video and shows the moments that support each answer.
+- [**Aerial tracking**](https://github.com/Esoteriikos/aerial-tracking-runtime-tensorrt): follows small objects in drone video within a fixed time per frame.
+- [**Emotion recognizer**](https://github.com/Esoteriikos/emotion-recognizer): finds faces in photos, video or a webcam and labels the expression.
 
 ## Experience
 
