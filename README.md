@@ -26,7 +26,6 @@ I'm finishing an M.S. in Computer Science at the University of Southern Californ
 - [**Agent run review console**](https://github.com/Esoteriikos/agent-run-review-console): finds the step where an agent run went wrong.
 - [**Parallel agent merge coordinator**](https://github.com/Esoteriikos/parallel-agent-merge-coordinator): lets several coding agents work on one repository and catches conflicts that Git misses.
 - [**Agent judge evaluation**](https://github.com/Esoteriikos/calibrated-agent-judge-evaluation): measures how well a judge ranks coding-agent runs, using 3,430 public runs.
-- [**Screen reader agent**](https://github.com/Esoteriikos/screen-reader-agent-for-blind-users): describes a web page, finds what you ask for, and acts only after you say yes.
 
 ## Vision and video
 
