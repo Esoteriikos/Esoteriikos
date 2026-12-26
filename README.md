@@ -8,14 +8,31 @@ I'm finishing an M.S. in Computer Science at the University of Southern Californ
 
 ## AI in products
 
-| Project | What a person can do with it | How it behaves |
-|---|---|---|
-| [**Web assistant for blind users**](https://github.com/Esoteriikos/screen-reader-agent-for-blind-users) | Say what you want from a web page, and have it found and done for you | Completes all 20 test tasks, and asks twice before it sends, pays or deletes |
-| [**Agent run review console**](https://github.com/Esoteriikos/agent-run-review-console) | Open a failed AI agent run and jump to the step that went wrong | Names the exact step in 31.7% of 161 failed runs, against 20.5% for the best fixed guess |
-| [**Parallel coding agents**](https://github.com/Esoteriikos/parallel-agent-merge-coordinator) | Give several coding agents work in one repository and merge it safely | Stops 10 of 12 breaking conflicts in its test set, where Git alone stops 3 |
-| [**DevOps Command Center**](https://github.com/Esoteriikos/LLM-MCP-Command-Center) | Run Git and Docker tasks by asking in plain English | Gemini picks the tool, and MCP runs it |
-| [**Financial research platform**](https://github.com/Esoteriikos/Financial-Research-Platform) | Enter a stock ticker and get a research report to read or download | Combines live market data, news and Gemini analysis |
-| [**Real-time voice and robot serving**](https://github.com/Esoteriikos/deadline-aware-realtime-model-serving) | Talk to an assistant and interrupt it mid-sentence | Stops the reply when you speak, and drops work nobody needs |
+- [**DevOps Command Center**](https://github.com/Esoteriikos/LLM-MCP-Command-Center): run Git and Docker tasks by asking in plain English. Gemini picks the tool and MCP runs it.
+- [**Financial research platform**](https://github.com/Esoteriikos/Financial-Research-Platform): enter a stock ticker and get a report built from market data, news and Gemini analysis.
+- [**Real-time voice and robot serving**](https://github.com/Esoteriikos/deadline-aware-realtime-model-serving): talk to an assistant and interrupt it mid-sentence, and it stops to listen.
+- [**Real-time anomaly detection**](https://github.com/Esoteriikos/Real-Time-Anomaly-Detection): scores transactions for fraud as they stream in, with an API and live dashboards.
+
+## Accessible AI
+
+[**Screen reader agent**](https://github.com/Esoteriikos/screen-reader-agent-for-blind-users) is a browser assistant designed for blind users. Instead of listening to a whole page, you say what you want and it finds it.
+
+- **It reads what a screen reader reads.** It works from the page's accessibility tree, not from a screenshot.
+- **You stay in control.** Nothing happens until you say yes, and sending, paying or deleting needs a second yes.
+- **It gets things done.** It completes all 20 of its test tasks, from filling in a form to deleting one message out of many.
+
+## Agents and evaluation
+
+- [**Agent run review console**](https://github.com/Esoteriikos/agent-run-review-console): finds the step where an agent run went wrong.
+- [**Parallel agent merge coordinator**](https://github.com/Esoteriikos/parallel-agent-merge-coordinator): lets several coding agents work on one repository and catches conflicts that Git misses.
+- [**Agent judge evaluation**](https://github.com/Esoteriikos/calibrated-agent-judge-evaluation): measures how well a judge ranks coding-agent runs, using 3,430 public runs.
+- [**Screen reader agent**](https://github.com/Esoteriikos/screen-reader-agent-for-blind-users): describes a web page, finds what you ask for, and acts only after you say yes.
+
+## Vision and video
+
+- [**Streaming video understanding**](https://github.com/Esoteriikos/streaming-video-understanding): answers questions about a live video and shows the moments that support each answer.
+- [**Aerial tracking**](https://github.com/Esoteriikos/aerial-tracking-runtime-tensorrt): follows small objects in drone video within a fixed time per frame.
+- [**Emotion recognizer**](https://github.com/Esoteriikos/emotion-recognizer): finds faces in photos, video or a webcam and labels the expression.
 
 ## The engineering behind it
 
@@ -28,7 +45,7 @@ An AI feature is only as good as the software around it. These are the parts I'v
 | [**Log engine**](https://github.com/Esoteriikos/partitioned-log-engine-with-query-planner)<br>Go | Uses small indexes to decide which data a query can skip before reading it | Exact-value queries run 19 to 125 times faster than its own full scan |
 | [**GPU cluster scheduler**](https://github.com/Esoteriikos/gpu-cluster-fair-share-scheduler)<br>Go | Shares a GPU cluster fairly between teams, tested on public traces | Cut p95 wait from 35 hours to 29 minutes on Microsoft's Philly trace at 80% load |
 
-Also: [how far an AI judge can be trusted](https://github.com/Esoteriikos/calibrated-agent-judge-evaluation), measured on 3,430 public agent runs, and [LLM batch inference](https://github.com/Esoteriikos/preemption-safe-llm-inference-platform) that keeps going when a GPU is taken away.
+Also: [LLM batch inference](https://github.com/Esoteriikos/preemption-safe-llm-inference-platform) that keeps going when a GPU is taken away.
 
 ## Experience
 
@@ -37,9 +54,3 @@ Also: [how far an AI judge can be trusted](https://github.com/Esoteriikos/calibr
 - **University of Southern California**, 2025 to 2026: applications and data integration in daily use at the university.
 - **HERE Technologies**, 2024: tools that help engineers find their way through complex systems.
 - **Tata Consultancy Services**, 2021 to 2024: AI, computer vision and real-time systems for retail.
-
-## Tools I use most
-
-- **AI:** LLM APIs, agents, MCP, LangGraph, evaluation, PyTorch, vLLM
-- **Product:** Python, FastAPI, TypeScript, React
-- **Systems:** Go, C++, CUDA, Docker, Kubernetes, Linux
