@@ -46,6 +46,15 @@ Also: [LLM batch inference](https://github.com/Esoteriikos/preemption-safe-llm-i
 - [**Aerial tracking**](https://github.com/Esoteriikos/aerial-tracking-runtime-tensorrt): follows small objects in drone video within a fixed time per frame.
 - [**Emotion recognizer**](https://github.com/Esoteriikos/emotion-recognizer): finds faces in photos, video or a webcam and labels the expression.
 
+## Open source
+
+Pull requests in review:
+
+- [**vLLM**](https://github.com/vllm-project/vllm/pull/78152): shows how to tell a complete streamed answer from one that was cut off or failed.
+- [**Sentence Transformers**](https://github.com/huggingface/sentence-transformers/pull/4772): explains how two methods for smaller, faster embedding models differ.
+- [**Railtracks**](https://github.com/RailtownAI/railtracks/pull/1968): fixes links in the MCP tools guide that led back to the same page.
+- **Advanced Hybrid RAG**: [tests](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/276) that tied search results keep a stable order, and a [worked example](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/277) of how two search rankings are combined.
+
 ## Experience
 
 - **T-Mobile**, 2026: enterprise data systems, as an intern.
