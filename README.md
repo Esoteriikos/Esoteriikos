@@ -46,6 +46,18 @@ Also: [LLM batch inference](https://github.com/Esoteriikos/preemption-safe-llm-i
 - [**Aerial tracking**](https://github.com/Esoteriikos/aerial-tracking-runtime-tensorrt): follows small objects in drone video within a fixed time per frame.
 - [**Emotion recognizer**](https://github.com/Esoteriikos/emotion-recognizer): finds faces in photos, video or a webcam and labels the expression.
 
+## Open source
+
+I contribute to open-source AI projects. Recent pull requests:
+
+- **vLLM**: [Explain streaming errors and aborts in the OpenAI-compatible server](https://github.com/vllm-project/vllm/pull/78152)
+- **LlamaIndex**: [Support llama-index-program-guidance 0.7.x](https://github.com/run-llama/llama_index/pull/25170)
+- **Sentence Transformers**: [Clarify how Matryoshka2dLoss differs from Espresso](https://github.com/huggingface/sentence-transformers/pull/4772)
+- **Railtracks**: [Flag decision nodes in the session graph](https://github.com/RailtownAI/railtracks/pull/1969)
+- **Railtracks**: [Fix circular links in the MCP tools guide](https://github.com/RailtownAI/railtracks/pull/1968)
+- **Advanced Hybrid RAG**: [Test stable ordering of tied FlashRank scores](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/276)
+- **Advanced Hybrid RAG**: [Explain reciprocal rank fusion with an example](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/277)
+
 ## Experience
 
 - **T-Mobile**, 2026: enterprise data systems, as an intern.
